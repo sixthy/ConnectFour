@@ -1,4 +1,3 @@
-
 package jogo;
 
 import java.io.BufferedReader;
